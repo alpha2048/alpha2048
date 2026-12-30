@@ -21,10 +21,6 @@ https://alpha2048.com/
 [![My Qiita contributions](https://qiita-badge.apiapi.app/s/alpha2048/contributions.svg)](http://qiita.com/alpha2048)
 [![My Qiita followers](https://qiita-badge.apiapi.app/s/alpha2048/followers.svg)](http://qiita.com/alpha2048)
 
-## Service
-
-[いろコピ - カラーコード変換ツール](https://irocopy.pages.dev/)
-
 ----------------------------
 
 Please feel free to use my sample repositories.
